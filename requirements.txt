@@ -1,0 +1,8 @@
+encodec==0.1.1
+gradio==6.31.0
+numpy==2.2.6
+scipy==1.15.3
+soundfile==0.14.0
+torch==2.11.0
+torchaudio==2.11.0
+

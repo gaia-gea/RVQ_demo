@@ -1,14 +1,29 @@
-# EnCodec demo on Windows
+# RVQ audio comparison demo
 
-In PowerShell, from this folder, run:
+## Linux setup
 
-    .\.venv\Scripts\python.exe app.py
 
-Open the local address shown in the terminal. Upload a WAV or FLAC audio file
-and select "Generate comparisons". All six players remain visible together.
 
-The .venv environment uses the Python packages installed on this computer and
-a locally installed copy of EnCodec. Model weights are stored in model_cache.
-The initial download of the weights requires an internet connection. Processing
-runs on the CPU and may take some time. The kbps values are nominal index
-bitrates, not the size of the WAV files.
+```bash
+bash install_linux.sh
+.venv-linux/bin/python app.py
+```
+
+The installer uses `python3` by default. 
+
+Open the local address shown in the terminal, upload a WAV or FLAC audio file,
+and select **Generate comparisons**. All six players remain visible together.
+
+The model weights are downloaded on first use and cached in `model_cache`.
+Internet access is needed for installation and the first model download.
+
+## Existing Windows setup
+
+```powershell
+.\.venv\Scripts\python.exe app.py
+```
+
+The existing Windows environment uses packages installed on this computer.
+
+The demo converts audio to mono at 24 kHz. Processing runs on the CPU and may
+take some time. The kbps values are nominal index bitrates, not WAV file sizes.
